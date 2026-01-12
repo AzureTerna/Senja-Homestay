@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senja Homestay - Ketenangan Seperti Matahari Terbenam</title>
+    <meta name="description" content="Senja Homestay menawarkan penginapan nyaman, bersih, dan terjangkau dengan pemandangan sawah yang indah dan suasana senja yang hangat.">
+    <meta name="keywords" content="homestay, penginapan, senja, sawah, liburan, murah, nyaman, breakfast view">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #ea580c; /* Orange-600 */
+            --secondary-color: #047857; /* Emerald-700 */
+            --bg-light: #fff7ed; /* Orange-50 */
+        }
+    }
+
+    @layer base {
+        body {
+            @apply text-gray-800 bg-white font-sans;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-semibold tracking-tight;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply px-6 py-2 rounded-lg font-medium transition-colors duration-200 inline-flex items-center gap-2;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white hover:bg-orange-700 shadow-md hover:shadow-lg;
+        }
+        .btn-outline {
+            @apply border-2 border-[var(--primary-color)] text-[var(--primary-color)] hover:bg-orange-50;
+        }
+        .section-padding {
+            @apply py-16 px-4 md:px-8 max-w-7xl mx-auto;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Utilities -->
+    <script type="text/babel" src="utils/LanguageContext.js"></script>
+
+    <!-- Components -->
+    <script type="text/babel" src="components/Navbar.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/About.js"></script>
+    <script type="text/babel" src="components/Activities.js"></script>
+    <script type="text/babel" src="components/Rooms.js"></script>
+    <script type="text/babel" src="components/Booking.js"></script>
+    <script type="text/babel" src="components/Location.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    
+    <!-- Main App -->
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
